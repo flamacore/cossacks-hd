@@ -1,0 +1,16 @@
+# the test copy of the game, scratch pictures and notes: never here
+run/
+work/
+build/
+helper/bin/
+dist/
+*.obj
+*.pdb
+__pycache__/
+# only the test game's remote control is kept (docs/BUILDING.md)
+tools/*
+!tools/cos.py
+!tools/live.py
+!tools/units.py
+!tools/soak.py
+!tools/clip.py
