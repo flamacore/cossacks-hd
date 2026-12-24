@@ -4,7 +4,7 @@
 muzzle flashes that light the ranks, ray tracing and DLSS, at any resolution. One drop-in `ddraw.dll`.**
 
 <p align="center">
-  <img src="docs/media/hero.webp" alt="Flying from warships at sea over the beach to a harbour town" width="820">
+  <img src="docs/media/hero.webp" alt="Flying from a naval battle along the coast to a castle town, long shadows on the grass" width="820">
 </p>
 
 <p align="center">
@@ -34,15 +34,20 @@ what the game already has.
 ### Before & after
 
 <p align="center">
-  <img src="docs/media/before-after.webp" width="820" alt="The same harbour with the HD switch off and on">
-  <br><sub>Live in game, the HD switch (Ctrl+Shift+O) off and on.</sub>
+  <img src="docs/media/before-after.webp" width="820" alt="One naval battle with the HD switch on, off and on again">
+  <br><sub>One battle, played live, with the HD switch (Ctrl+Shift+O) on and off.</sub>
 </p>
 
-| A volley lights the ranks | The sun goes once around the town |
+| A volley lights the ranks | Dragging the sun around the town |
 |:---:|:---:|
 | <img src="docs/media/battle.webp" width="400" alt="Cavalry in blue firing at lines of soldiers in orange, muzzle flashes lighting them"> | <img src="docs/media/sun.webp" width="400" alt="Shadows sweeping around the buildings of a harbour town"> |
 | **From the cobbles to the whole bay** | **Warships on the new sea** |
-| <img src="docs/media/zoom.webp" width="400" alt="Zooming out from a street until the whole harbour is in view"> | <img src="docs/media/sea.webp" width="400" alt="Frigates on a moving sea with foam and shadows"> |
+| <img src="docs/media/zoom.webp" width="400" alt="Zooming out from a street until the whole harbour is in view"> | <img src="docs/media/sea.webp" width="400" alt="Flying over a moving sea to a fleet of frigates, foam and shadows on the water"> |
+| **Angle, field of view and zoom, live** | **Every soldier has a shadow** |
+| <img src="docs/media/camera.webp" width="400" alt="The camera tilting and widening over a bay while its sliders are dragged"> | <img src="docs/media/soldiers.webp" width="400" alt="Soldiers on a cobbled square next to a tower, each with a long shadow"> |
+
+<sub>Filmed in play at 2560×1440 with tuned light settings, ray tracing and DLAA on. The zoom, sea, camera and soldier clips also have the
+unofficial DLSS 5 on. The volley is the game's own demo battle at 1920×1080.</sub>
 
 ---
 
@@ -62,7 +67,7 @@ Ray tracing, ambient occlusion, relief, haze and depth of field each have their 
 judge in motion than in small pictures.
 
 <p align="center">
-  <img src="docs/media/settings-menu.webp" width="620" alt="The settings menu over the game">
+  <img src="docs/media/settings-menu.webp" width="620" alt="The settings menu over the harbour town, its Light and shadow tab open">
   <br><sub>The settings menu (Ctrl+O).</sub>
 </p>
 
